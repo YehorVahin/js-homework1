@@ -1,3 +1,7 @@
+const section = (title) => console.log(`\n=== ${title} ===`);
+
+section("1. Значення різних типів");
+
 const price = 2500;
 const username = "Yehor";
 const isStudent = false;
@@ -19,6 +23,8 @@ console.log(
 );
 console.log("object :", user, "->", typeof user);
 
+section("2. Переприсвоєння і мутація");
+
 let counter = 1;
 console.log("counter до переприсвоєння :", counter);
 counter = 2;
@@ -30,9 +36,13 @@ user.age = 30;
 console.log("user.age після мутації: ", user.age);
 console.log("Це той самий об'єкт (user === userAlias)", user === userAlias);
 
+section("3. toFixed(2)");
+
 const formatted = price.toFixed(2);
 console.log("Результат toFixed(2) :", formatted);
 console.log("Тип результату: ", typeof formatted);
+
+section("4. NaN і некоректне перетворення");
 
 const broken = Number("123abc");
 console.log("Number(123abc): ", broken);
