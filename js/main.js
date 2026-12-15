@@ -47,3 +47,17 @@ section("4. NaN і некоректне перетворення");
 const broken = Number("123abc");
 console.log("Number(123abc): ", broken);
 console.log("Number.isNan(broken): ", Number.isNaN(broken));
+
+section("5. BigInt");
+
+const start = 123n;
+const result = start + 1n;
+
+console.log("Початкове значення   :", start);
+console.log(`Результат ${start}n + 1n  :`, result);
+console.log(
+  "Дорівнює 124n        :",
+  result === 124n,
+  "| typeof:",
+  typeof result,
+);
